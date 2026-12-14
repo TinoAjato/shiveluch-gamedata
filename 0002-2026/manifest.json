@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "id": "0002-2026",
+  "revision": "0a92cd9b45bb3fab6d6955021f7d0544dc05f63c38f6a38d42b675c63add8631",
+  "files": {
+    "getdata.json": {
+      "sha256": "0955c1a84fe5053c32b273dc9519de5803c808ffc9bb52101d5f9937465053e0",
+      "bytes": 41077
+    },
+    "qr-codes.json": {
+      "sha256": "19633bc6fae2bef2caf6fba28f7f0667b91669b0b023b2c1c2debd43956685f3",
+      "bytes": 21
+    }
+  }
+}
