@@ -69,13 +69,13 @@
   },
   "archive": {
     "name": "map.kmz",
-    "bytes": 8779005,
-    "sha256": "094b7e001a9c607d10e11acea351615dfb814590b628de842351df087cf8a4c6",
+    "bytes": 3897253,
+    "sha256": "d619b61f321b22551dc90c9c24abd778bc8b144eb95d45da166f5f72b93488da",
     "files": [
       {
         "name": "map.kmz",
-        "bytes": 8779005,
-        "sha256": "094b7e001a9c607d10e11acea351615dfb814590b628de842351df087cf8a4c6"
+        "bytes": 3897253,
+        "sha256": "d619b61f321b22551dc90c9c24abd778bc8b144eb95d45da166f5f72b93488da"
       }
     ]
   }
